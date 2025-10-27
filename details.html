@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Details - Carrier.ai</title>
+  <link rel="stylesheet" href="css/loginstyle.css">
+  <link rel="stylesheet" href="css/theme-toggle.css">
+</head>
+<body>
+  <header>
+    <div class="navbar">
+      <div class="logo">Carrier.ai</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="planner.html">Career Planner</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="explorer.html">Explore</a>
+        <div class="theme-toggle-container">
+          <button id="theme-toggle" onclick="toggleDetailsTheme()" title="Switch theme">🌙</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+  <div class="card">
+    <h2>Login</h2>
+    <form action="planner.html" method="get">
+      <label>Career Goal:</label><br>
+      <input type="text" required><br>
+      <label>Available Time (hours/week):</label><br>
+      <input type="number" required><br>
+      <label>Learning Preference:</label><br>
+      <select>
+        <option>Free</option>
+        <option>Paid</option>
+      </select><br>
+      <label>Language Preference:</label><br>
+      <input type="text"><br><br>
+      <button class="button-primary" type="submit">Continue</button>
+    </form>
+  </div>
+  <script src="js/details-theme.js"></script>
+</body>
+</html> 
